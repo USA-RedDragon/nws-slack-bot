@@ -1,4 +1,4 @@
-FROM ghcr.io/usa-reddragon/python-gis:main@sha256:e56f7ea7093862153a1dadb34ef91161d7f4482e5c991ec3aa45cd20ce9e291f
+FROM ghcr.io/usa-reddragon/python-gis:main@sha256:8cc995d28557ca1d33d753a34a711ef315d87be590d499cf0b499ff48b379f72
 
 ENV PYTHONUNBUFFERED=1
 
